@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-12-04T07:43:37",
+  "geradoEm": "2026-12-04T14:56:41",
   "statusOptions": [
     "Continuidade da Semana Anterior",
     "A Fazer",
@@ -18,7 +18,7 @@
       "setor": "Caio",
       "responsavel": "Caio",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-11-30",
       "obs": "marcar com a vizinha DANUBIA",
       "origem": ""
@@ -40,7 +40,7 @@
       "setor": "Caio",
       "responsavel": "Caio",
       "prioridade": "Média",
-      "status": "Continuidade da Semana Anterior",
+      "status": "Concluído",
       "semana": "2026-11-30",
       "obs": "",
       "origem": ""
@@ -190,7 +190,7 @@
     },
     {
       "id": "3f2c5ab5-32d3-81eb-aa2b-fb7061d90d99",
-      "nome": "TB 14 QD 42 LT 29 CS 2 - Copo da caixa sifonada do box do banh. suite está quebrado.  tentamos vedar com PU, mas nao foi eficiente.  Cliente nao utiliza o banheiro suite e pelo copo estar quebrado nao acumula agua, causando retorno dos gases",
+      "nome": "TB 14 QD 42 LT 29 CS 2 - Copo da caixa sifonada do box do banh. suite está quebrado. tentamos vedar com PU, mas nao foi eficiente. Cliente nao utiliza o banheiro suite e pelo copo estar quebrado nao acumula agua, causando retorno dos gases",
       "setor": "Caio",
       "responsavel": "Caio",
       "prioridade": "Média",
